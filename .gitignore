@@ -1,0 +1,13 @@
+# Ignorar as senhas e configurações locais
+.env
+
+# Ignorar a pasta de pacotes (ela é muito pesada e o package.json já sabe como recriá-la)
+node_modules/
+
+# Ignorar o banco de dados real (não queremos expor as transações financeiras dos usuários!)
+*.db
+
+# Ignorar agentes
+.agents/
+.agent/
+.cursor
